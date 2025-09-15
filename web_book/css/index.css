@@ -15,6 +15,11 @@ section.top-page{
     color: white;
 }
 
+.lien-vers-une-page{
+    color: white;
+    text-decoration: none;
+}
+
 nav.nav{
     display:flex;
     justify-content: space-between;
